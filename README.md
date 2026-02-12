@@ -1,6 +1,6 @@
 # Spring Boot Boilerplate
 
-Kotlin + Spring Boot 보일러플레이트입니다. 비즈니스 로직은 제거하고 공통 인프라 구성을 남겼습니다.
+Kotlin + Spring Boot 보일러플레이트입니다.
 
 ## 포함된 구성
 
